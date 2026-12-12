@@ -1,1 +1,1 @@
-Groundtruth data for activity-logger
+Groundtruth data for activity-logger.

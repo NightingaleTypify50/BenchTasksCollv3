@@ -1,1 +1,1 @@
-This is an user system prompt for activity-logger
+This is the user prompt for activity-logger.
