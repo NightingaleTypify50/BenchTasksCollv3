@@ -1,0 +1,1 @@
+Please complete the implementation for social-publisher in a beautiful way.
